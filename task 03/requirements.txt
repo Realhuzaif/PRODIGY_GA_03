@@ -1,0 +1,19 @@
+# Markov Text Generator Requirements
+# This project uses only Python standard libraries, so no external dependencies are needed
+# However, if you want to add optional enhancements, you can uncomment the lines below:
+
+# For web interface (optional)
+# flask==2.3.3
+# flask-cors==4.0.0
+
+# For better text processing (optional)
+# nltk==3.8.1
+# textstat==0.7.3
+
+# For data visualization (optional)
+# matplotlib==3.7.2
+# seaborn==0.12.2
+
+# For testing
+# pytest==7.4.0
+# pytest-cov==4.1.0
